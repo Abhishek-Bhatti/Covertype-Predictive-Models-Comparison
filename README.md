@@ -22,7 +22,7 @@ The following models are tested here to predict categorical classes on the UCI C
 | **RBF Sampler** | 489.52 | 14.22 | 2519.8 | 0.7701 | 0.6762 |
 
 ---
-**Observations**
+## Observations
 
 1. **RBF Sampler vs. Softmax Regression**
 
@@ -47,6 +47,6 @@ Quadratic DA severely underperforms since it forces the creation of a covariance
 While XGBoost is considered to be a great model for the classification of tabular data, it loses out to Random Forests since it has not been set up (tuned) to predict in full capacity. The `max_depth` for XGBoost is set to =6 by default, while Random Forests can go as deep as 30 levels (1000s of nodes). They are also "turn-key", in that not much tuning is required for them. Alongside this, the fact that Random Forest forces the trees within it to only predict on random selections of features helps it focus on relations that other models would not have focussed on.
 
 ---
-**Final Conclusion**
+## Final Conclusion
 
 While Random Forest achieved the highest predictive power (F1=0.92), the ReLU Neural Network emerged as the most "production-ready" model, offering a strong balance between high accuracy (0.88) and extremely low inference latency (2.05 $\mu s$).

@@ -37,7 +37,7 @@ This proves that projecting the data into higher dimensions helps the model to p
 * **Linear DA** -> F1-Macro Score: 0.5
 * **Quadratic DA** -> F1-Macro Score: 0.12
 
-Quadratic DA severely underperforms since it forces the creation of a covariance matrix for each class, while Linear DA keeps one covariance matrix for all columns. When QDA encounters a class that doesn't have enough instances to fill in all the cells of its covariance matrix, the matrix becomes **singular**, which leads to nonsensical predictions when it tries to invert its matrix. As can be seen here, QDA's accuracy (0.08) is worse than simply guessing (P(Correct Guess) = 0.14)
+Quadratic DA severely underperforms since it forces the creation of a covariance matrix for each class, while Linear DA keeps one covariance matrix for all classes. When QDA encounters a class that doesn't have enough instances to fill in all the cells of its covariance matrix, the matrix becomes **singular**, which leads to nonsensical predictions when it tries to invert its matrix. As can be seen here, QDA's accuracy (0.08) is worse than simply guessing (P(Correct Guess) = 0.14)
 
 3. **XGBoost vs Random Forest**
 
